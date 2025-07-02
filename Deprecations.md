@@ -7,9 +7,11 @@
 
 ## Communities
 
-- ❌ removed in `sfdx-browserforce-plugin@5`
 - 🔗 Salesforce Setup Page URL: `/lightning/setup/NetworkSettings/home`
 - 👉 Checkbox "Enable Digital Experiences"
+- 🚀 implemented in [sfdx-browserforce-plugin@1.2.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v1.2.0) March 2019
+- ✅ supported in Metadata [CommunitiesSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_communitiessettings.htm) `enableNetworksEnabled` since Salesforce API v47.0 (Winter '20)
+- ❌ removed in [sfdx-browserforce-plugin@5.0.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v5.0.0) July 2025
 
 <img width="809" alt="Untitled" src="https://github.com/user-attachments/assets/c6a8a447-b470-430b-b391-2833b9dd45f3" />
 
@@ -28,7 +30,7 @@ Deprecated `browserforce-config.json`:
 
 For Scratch Orgs, please use a `config/project-scratch-def.json` like this:
 
-```
+```json
 {
   "orgName": "Browserforce",
   "edition": "Developer",
