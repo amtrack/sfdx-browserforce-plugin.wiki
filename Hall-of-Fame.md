@@ -5,7 +5,7 @@
 > Where previously browser automation was needed,
 > you can now apply the setting using your Scratch Org Definition File or a deployment. ✅
 
-Here's a list of features of sfdx-browserforce-plugin which have been removed in favor of using the Metadata API instead:
+Here's a list of settings which have been removed from sfdx-browserforce-plugin in favor of using the Metadata API instead:
 
 ## Communities
 
