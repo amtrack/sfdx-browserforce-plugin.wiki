@@ -183,3 +183,59 @@ sf project deploy start --source-dir unpackaged
     <privateKeyExportable>true</privateKeyExportable>
 </Certificate>
 ```
+
+## Security Sharing
+
+- 🔗 Salesforce Setup Menu: Security > Sharing Settings (`/lightning/setup/SecuritySharing/home`)
+- 👉 Button "Enable External Sharing Model" / "Disable External Sharing Model"
+- 🚀 implemented in [sfdx-browserforce-plugin@0.1.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v0.1.0) February 2018
+- ✅ supported in Metadata [SharingSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_sharingsettings.htm) `enableExternalSharingModel` since Salesforce API v47.0 (Winter '20)
+- ❌ removed in [sfdx-browserforce-plugin@5.0.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v5.0.0) July 2025
+
+<img width="465" alt="Screenshot Sharing Settings" src="https://github.com/user-attachments/assets/976374b8-9300-41d0-b518-340fdd824f63" />
+
+Deprecated `browserforce-config.json`:
+
+```json
+{
+  "$schema": "https://github.com/amtrack/sfdx-browserforce-plugin/blob/v4.8.2/src/plugins/schema.json",
+  "settings": {
+    "security": {
+      "sharing": {
+        "enableExternalSharingModel": true
+      }
+    }
+  }
+}
+```
+
+For Scratch Orgs, please use a `config/project-scratch-def.json` like this:
+
+```json
+{
+  "orgName": "Browserforce",
+  "edition": "Developer",
+  "language": "en_US",
+  "features": [],
+  "settings": {
+    "sharingSettings": {
+      "enableExternalSharingModel": true
+    }
+  }
+}
+```
+
+For Sandbox and Production orgs, enable the setting using an explicit deployment:
+
+```shell
+sf project deploy start --source-dir unpackaged
+```
+
+`unpackaged/settings/Sharing.settings-meta.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <enableExternalSharingModel>true</enableExternalSharingModel>
+</SharingSettings>
+```
