@@ -84,3 +84,13 @@ Enable Sales Navigator Integration
 Enable Status-Based Capacity Model
 
 <img width="726" alt="Screenshot Omni-Channel Settings" src="https://github.com/user-attachments/assets/d214fb58-52be-41ed-8e4f-671cab9d6db9" />
+
+# OpportunitySplits
+
+- Salesforce Setup Menu: Feature Settings -> Sales -> Opportunities -> Opportunity Splits Settings (`/lightning/setup/OpportunitySplitSetup/home`)
+
+Enable and Set Up Opportunity Splits.
+
+Prerequisite: Opportunity Teams must be enabled e.g. by deploying 'Settings:Opportunity' containing `<enableOpportunityTeam>true</enableOpportunityTeam>`.
+
+<img width="880" alt="Screenshot Opportunity Splits Settings" src="https://github.com/user-attachments/assets/4a0b63d2-e4de-4779-a4d9-055be5661c7f" />
