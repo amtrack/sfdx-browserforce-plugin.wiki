@@ -94,3 +94,72 @@ Enable and Set Up Opportunity Splits.
 Prerequisite: Opportunity Teams must be enabled e.g. by deploying 'Settings:Opportunity' containing `<enableOpportunityTeam>true</enableOpportunityTeam>`.
 
 <img width="880" alt="Screenshot Opportunity Splits Settings" src="https://github.com/user-attachments/assets/4a0b63d2-e4de-4779-a4d9-055be5661c7f" />
+
+# PermissionSets
+
+Adds the ability to provide access to service presence statuses via Permission Sets.
+
+Example:
+
+```json
+{
+  "$schema": "https://raw.githubusercontent.com/amtrack/sfdx-browserforce-plugin/main/src/plugins/schema.json",
+  "settings": {
+    "permissionSets": [
+      {
+        "permissionSetName": "ServicePresenceTest",
+        "servicePresenceStatuses": ["TestStatus", "TestStatus3"]
+      }
+    ]
+  }
+}
+```
+
+# Picklists
+
+- Replace (and delete) picklist values
+- Manage (create/modify/delete) Field Dependencies on CustomFields. If a Field Dependency already exists for the dependent field, it will be deleted.
+
+# RecordTypes
+
+- Delete inactive record types
+
+# RelateContactToMultipleAccounts
+
+Doing this through the Metadata API (`AccountSettings.enableRelateContactToMultipleAccounts`) will not always make the AccountContactRelation object available. Enabling the feature using the setup does always work, therefore this plugin.
+
+# ReportsAndDashboards
+
+Enable Enhanced Folder Sharing.
+If your organization was created after the Summer ’13 Salesforce release, you already have enhanced folder sharing enabled.
+
+# SalesforceCpqConfig
+
+Set up the Salesforce CPQ package.
+
+![image](https://github.com/user-attachments/assets/bf6651a9-531c-4319-a0ca-a71e8cd2be69)
+
+# SalesforceToSalesforce
+
+Enable Salesforce To Salesforce
+
+<img width="1193" alt="Screenshot Enable Salesforce To Salesforce" src="https://github.com/user-attachments/assets/a4ab17c9-b1fc-4d5f-8f46-c7f6700418cb" />
+
+# Security
+
+## CertificateAndKeyManagement
+
+- Salesforce Setup Menu: Security -> Certificate and Key Management (`/lightning/setup/CertificatesAndKeysManagement/home`)
+
+- Import Certificate from Keystore
+- Create Self-Signed Certificates
+
+<img width="671" alt="Screenshot Import Certificate from Keystore" src="https://github.com/user-attachments/assets/57a753fd-8ca6-430a-a4ca-359bc104dca2" />
+
+## AuthenticationConfiguration
+
+- Salesforce Setup Menu: Company Settings -> My Domain (`/lightning/setup/OrgDomain/home`)
+
+Toggle Authentication Services in Authentication Configuration Section of My Domain Page
+
+<img width="907" alt="Screenshot Authentication Configuration" src="https://github.com/user-attachments/assets/bef47b40-00d3-4b10-82e3-fb74bdf1dc35" />
