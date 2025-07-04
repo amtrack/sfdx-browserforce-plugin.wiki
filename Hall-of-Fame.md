@@ -149,8 +149,8 @@ Deploy a Certificate and the IdentityProviderSettings:
 $ tree unpackaged
 unpackaged
 ├── certs
-│   ├── SelfSignedCert.crt
-│   └── SelfSignedCert.crt-meta.xml
+│   ├── identity_provider.crt
+│   └── identity_provider.crt-meta.xml
 └── settings
     └── IdentityProvider.settings-meta.xml
 
@@ -166,12 +166,12 @@ sf project deploy start --source-dir unpackaged
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <IdentityProviderSettings xmlns="http://soap.sforce.com/2006/04/metadata">
-    <certificateName>SelfSignedCert</certificateName>
+    <certificateName>identity_provider</certificateName>
     <enableIdentityProvider>true</enableIdentityProvider>
 </IdentityProviderSettings>
 ```
 
-`unpackaged/certs/SelfSignedCert.crt-meta.xml`:
+`unpackaged/certs/identity_provider.crt-meta.xml`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -179,7 +179,7 @@ sf project deploy start --source-dir unpackaged
     <caSigned>false</caSigned>
     <encryptedWithPlatformEncryption>false</encryptedWithPlatformEncryption>
     <keySize>2048</keySize>
-    <masterLabel>SelfSignedCert</masterLabel>
+    <masterLabel>identity_provider</masterLabel>
     <privateKeyExportable>true</privateKeyExportable>
 </Certificate>
 ```
