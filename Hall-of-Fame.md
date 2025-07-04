@@ -239,3 +239,139 @@ sf project deploy start --source-dir unpackaged
     <enableExternalSharingModel>true</enableExternalSharingModel>
 </SharingSettings>
 ```
+
+## DeferSharingCalculation
+
+- 🔗 Salesforce Setup Menu: Security > Defer Sharing Calculations (`/lightning/setup/DeferSharingCalculations/home`)
+- 👉 Button "Suspend" / "Resume"
+- 🚀 implemented in [sfdx-browserforce-plugin@1.7.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v1.7.0) June 2020
+- ✅ supported in Metadata [SharingSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_sharingsettings.htm) `deferSharingRules` since Salesforce API v49.0 (Summer '20)
+- ❌ removed in [sfdx-browserforce-plugin@5.0.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v5.0.0) July 2025
+
+<img width="642" alt="Screenshot Defer Sharing Rules" src="https://github.com/user-attachments/assets/839d3ded-baba-4f18-a296-eb3098e5c56c" />
+
+Deprecated `browserforce-config.json`:
+
+```json
+{
+  "$schema": "https://github.com/amtrack/sfdx-browserforce-plugin/blob/v4.8.2/src/plugins/schema.json",
+  "settings": {
+    "security": {
+      "sharing": {
+        "enableExternalSharingModel": true
+      }
+    }
+  }
+}
+```
+
+For Scratch Orgs, please use a `config/project-scratch-def.json` like this:
+
+```json
+{
+  "orgName": "Browserforce",
+  "edition": "Developer",
+  "language": "en_US",
+  "features": ["DeferSharingCalc"],
+  "settings": {
+    "sharingSettings": {
+      "deferSharingRules": true
+    }
+  }
+}
+```
+
+For Sandbox and Production orgs, enable the setting using an explicit deployment:
+
+```shell
+sf project deploy start --source-dir unpackaged/permissionsets
+sf org assign permset -n Defer_Sharing
+sf project deploy start --source-dir unpackaged/settings
+```
+
+`unpackaged/permissionsets/Defer_Sharing.permissionset-meta.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Defer Sharing</label>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>AssignPermissionSets</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>DeferSharingCalculations</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>DelegatedTwoFactor</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>FreezeUsers</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageInternalUsers</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageIpAddresses</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageLoginAccessPolicies</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManagePasswordPolicies</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageProfilesPermissionsets</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageRoles</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageSharing</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ManageUsers</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>MonitorLoginHistory</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ResetPasswords</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ViewAllUsers</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ViewRoles</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ViewSetup</name>
+    </userPermissions>
+</PermissionSet>
+```
+
+`unpackaged/settings/Sharing.settings-meta.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deferSharingRules>true</deferSharingRules>
+</SharingSettings>
+```
