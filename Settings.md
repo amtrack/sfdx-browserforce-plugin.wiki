@@ -21,3 +21,4 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 - Salesforce Classic Setup Menu: Customize -> Customer Portal -> Customer Portal Settings (`/_ui/core/portal/CustomerSuccessPortalSetup/e`)
 
 <img width="505" alt="Screenshot Customer Portal" src="https://github.com/user-attachments/assets/0dd22249-b5b5-41e8-b219-3b297711680c" />
+<img width="742" alt="Screenshot Customer Portal Setup" src="https://github.com/user-attachments/assets/08763029-443e-4baa-96af-e1a504766cf5" />
