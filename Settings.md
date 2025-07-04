@@ -15,3 +15,9 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 - Salesforce Setup Menu: Company Settings -> Company Information (`/lightning/setup/CompanyProfileInfo/home`)
 
 <img width="745" alt="Screenshot Company Information" src="https://github.com/user-attachments/assets/785d74da-c000-4a61-b74b-af0c8e894cdb" />
+
+# CustomerPortal
+
+- Salesforce Classic Setup Menu: Customize -> Customer Portal -> Customer Portal Settings (`/_ui/core/portal/CustomerSuccessPortalSetup/e`)
+
+<img width="505" alt="Screenshot Customer Portal" src="https://github.com/user-attachments/assets/0dd22249-b5b5-41e8-b219-3b297711680c" />
