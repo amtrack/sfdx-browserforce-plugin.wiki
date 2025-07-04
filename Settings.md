@@ -1,5 +1,7 @@
 # ActivitySettings
 
+- Salesforce Setup Menu: Feature Settings -> Sales -> Activity Settings (`/lightning/setup/HomeActivitiesSetupPage/home`)
+
 <img width="657" alt="Screenshot Activity Settings" src="https://github.com/user-attachments/assets/b53b58b7-17c8-4b04-a14c-7d0a3323c8aa" />
 
 Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleContactsToTasksAndEvents` field, it is not possible to enable this setting using an API.
