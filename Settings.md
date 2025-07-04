@@ -50,4 +50,13 @@ Once set up, it can be configured using HighVelocitySalesSettings Metadata https
 
 # HistoryTracking
 
-Enable/Disable History Tracking on CustomObjects and CustomFields
+Enable/Disable History Tracking on CustomObjects and CustomFields.
+This feature specifically closes a gap where you cannot enable field history tracking for custom Person Account fields via the Metadata API.
+
+# HomePageLayouts
+
+Assign Home Page Layouts for Profiles.
+
+- Salesforce Classic Setup Menu: Customize -> Home -> Home Page Layouts (`/setup/ui/assignhomelayoutedit.jsp`)
+
+<img width="474" alt="Screenshot Home Page Layout Assigment" src="https://github.com/user-attachments/assets/f2cd0bf9-e612-4ab8-91f1-dfecb1b88985" />
