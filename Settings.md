@@ -68,3 +68,11 @@ Assign Home Page Layouts for Profiles.
 Although the Metadata API has a field activeThemeName in LightningExperienceSettings it's not possible to activate any of the standard themes like Lightning and LightningLite or SalesforceCosmos.
 
 <img width="1195" alt="Screenshot Themes and Branding" src="https://github.com/user-attachments/assets/08f7d537-6605-4167-84a3-b469be179426" />
+
+# LinkedInSalesNavigatorSettings
+
+- Salesforce Setup Menu: Feature Settings -> Sales -> LinkedIn Sales Navigator (`/lightning/setup/LinkedInSalesNavigatorPage/home`)
+
+Enable Sales Navigator Integration
+
+<img width="1197" alt="Screenshot LinkedIn Sales Navigator" src="https://github.com/user-attachments/assets/3d8a58ce-88c2-4308-8f5f-7e6ba0ddb303" />
