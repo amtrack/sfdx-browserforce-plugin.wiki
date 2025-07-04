@@ -38,3 +38,11 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 > Choose between "No access", "System email only" and "All email"
 
 <img width="297" alt="Screenshot Email Deliverability" src="https://github.com/user-attachments/assets/58195d87-6592-4625-84ba-502d52b86bd6" />
+
+# HighVelocitySalesSetup
+
+- Salesforce Setup Menu: Feature Settings -> Sales -> Sales Engagement -> Sales Engagement Settings (`/lightning/setup/SalesEngagement/home`)
+
+Set Up and Enable Sales Engagement
+
+<img width="1116" alt="Screenshot Set Up and Enable Sales Engagement" src="https://github.com/user-attachments/assets/a3e37ecc-ea61-4468-bf10-e82646c91fa6" />
