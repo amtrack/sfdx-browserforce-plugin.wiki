@@ -76,3 +76,11 @@ Although the Metadata API has a field activeThemeName in LightningExperienceSett
 Enable Sales Navigator Integration
 
 <img width="1197" alt="Screenshot LinkedIn Sales Navigator" src="https://github.com/user-attachments/assets/3d8a58ce-88c2-4308-8f5f-7e6ba0ddb303" />
+
+# OmniChannelSettings
+
+- Salesforce Setup Menu: Feature Settings -> Service -> Omni-Channel -> Omni-Channel Settings (`/lightning/setup/OmniChannelSettings/home`)
+
+Enable Status-Based Capacity Model
+
+<img width="726" alt="Screenshot Omni-Channel Settings" src="https://github.com/user-attachments/assets/d214fb58-52be-41ed-8e4f-671cab9d6db9" />
