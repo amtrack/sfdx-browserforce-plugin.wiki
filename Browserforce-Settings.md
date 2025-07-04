@@ -163,3 +163,18 @@ Enable Salesforce To Salesforce
 Toggle Authentication Services in Authentication Configuration Section of My Domain Page
 
 <img width="907" alt="Screenshot Authentication Configuration" src="https://github.com/user-attachments/assets/bef47b40-00d3-4b10-82e3-fb74bdf1dc35" />
+
+# ServiceChannels
+
+Configure the status-based capacity model for Service Channels.
+
+# Slack
+
+- Salesforce Setup Menu: Slack -> Slack Apps Setup (`/lightning/setup/SlackSetupAssistant/home`)
+
+Set up Slack
+
+- Agree to Termns and Conditions
+- Enable the 'Sales Cloud for Slack' Slack App
+
+<img width="1223" alt="Screenshot Slack Apps Setup" src="https://github.com/user-attachments/assets/f82475c4-76ec-493b-9b89-a3ed1c29acbf" />
