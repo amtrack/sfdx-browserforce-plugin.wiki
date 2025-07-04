@@ -50,4 +50,4 @@ Once set up, it can be configured using HighVelocitySalesSettings Metadata https
 
 # HistoryTracking
 
-> Enable/Disable History Tracking on CustomObjects and CustomFields
+Enable/Disable History Tracking on CustomObjects and CustomFields
