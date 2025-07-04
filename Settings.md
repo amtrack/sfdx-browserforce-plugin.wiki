@@ -43,6 +43,7 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 
 - Salesforce Setup Menu: Feature Settings -> Sales -> Sales Engagement -> Sales Engagement Settings (`/lightning/setup/SalesEngagement/home`)
 
-Set Up and Enable Sales Engagement
+Due to a bug, High Velocity Sales needs to be set up and enabled initially using the UI.
+Once set up, it can be configured using HighVelocitySalesSettings Metadata https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_highvelocitysalessettings.htm
 
 <img width="1116" alt="Screenshot Set Up and Enable Sales Engagement" src="https://github.com/user-attachments/assets/a3e37ecc-ea61-4468-bf10-e82646c91fa6" />
