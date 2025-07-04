@@ -60,3 +60,11 @@ Assign Home Page Layouts for Profiles.
 - Salesforce Classic Setup Menu: Customize -> Home -> Home Page Layouts (`/setup/ui/assignhomelayoutedit.jsp`)
 
 <img width="474" alt="Screenshot Home Page Layout Assigment" src="https://github.com/user-attachments/assets/f2cd0bf9-e612-4ab8-91f1-dfecb1b88985" />
+
+# LightningExperience
+
+- Salesforce Setup Menu: User Interface -> Themes and Branding (`/lightning/setup/ThemingAndBranding/home`)
+
+Although the Metadata API has a field activeThemeName in LightningExperienceSettings it's not possible to activate any of the standard themes like Lightning and LightningLite or SalesforceCosmos.
+
+<img width="1195" alt="Screenshot Themes and Branding" src="https://github.com/user-attachments/assets/08f7d537-6605-4167-84a3-b469be179426" />
