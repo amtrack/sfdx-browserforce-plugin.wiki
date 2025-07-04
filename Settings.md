@@ -9,3 +9,9 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 > Beginning with API v36.0, this field is read-only in all versions of the API.
 >
 > Source: https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_activitiessettings.htm
+
+# CompanyInformation
+
+- Salesforce Setup Menu: Company Settings -> Company Information (`/lightning/setup/CompanyProfileInfo/home`)
+
+<img width="745" alt="Screenshot Company Information" src="https://github.com/user-attachments/assets/785d74da-c000-4a61-b74b-af0c8e894cdb" />
