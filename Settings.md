@@ -22,3 +22,11 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 
 <img width="505" alt="Screenshot Customer Portal" src="https://github.com/user-attachments/assets/0dd22249-b5b5-41e8-b219-3b297711680c" />
 <img width="742" alt="Screenshot Customer Portal Setup" src="https://github.com/user-attachments/assets/08763029-443e-4baa-96af-e1a504766cf5" />
+
+# DensitySettings
+
+- Salesforce Setup Menu: User Interface -> Density Settings (`/lightning/setup/DensitySetup/home`)
+
+> Toggle between Comfy and Compact
+
+<img width="1122" alt="Screenshot Density Settings" src="https://github.com/user-attachments/assets/36c526c4-7d65-4bac-a972-c998422e8faf" />
