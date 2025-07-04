@@ -30,3 +30,11 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 > Toggle between Comfy and Compact
 
 <img width="1122" alt="Screenshot Density Settings" src="https://github.com/user-attachments/assets/36c526c4-7d65-4bac-a972-c998422e8faf" />
+
+# EmailDeliverability
+
+- Salesforce Setup Menu: Email -> Deliverability (`/lightning/setup/OrgEmailSettings/home`)
+
+> Choose between "No access", "System email only" and "All email"
+
+<img width="297" alt="Screenshot Email Deliverability" src="https://github.com/user-attachments/assets/58195d87-6592-4625-84ba-502d52b86bd6" />
