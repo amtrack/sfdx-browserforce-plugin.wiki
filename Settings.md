@@ -27,7 +27,7 @@ Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleCo
 
 - Salesforce Setup Menu: User Interface -> Density Settings (`/lightning/setup/DensitySetup/home`)
 
-> Toggle between Comfy and Compact
+Toggle between Comfy and Compact
 
 <img width="1122" alt="Screenshot Density Settings" src="https://github.com/user-attachments/assets/36c526c4-7d65-4bac-a972-c998422e8faf" />
 
@@ -47,3 +47,7 @@ Due to a bug, High Velocity Sales needs to be set up and enabled initially using
 Once set up, it can be configured using HighVelocitySalesSettings Metadata https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_highvelocitysalessettings.htm
 
 <img width="1116" alt="Screenshot Set Up and Enable Sales Engagement" src="https://github.com/user-attachments/assets/a3e37ecc-ea61-4468-bf10-e82646c91fa6" />
+
+# HistoryTracking
+
+> Enable/Disable History Tracking on CustomObjects and CustomFields
