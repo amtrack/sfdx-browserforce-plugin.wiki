@@ -1,0 +1,9 @@
+# ActivitySettings
+
+<img width="657" alt="Screenshot Activity Settings" src="https://github.com/user-attachments/assets/b53b58b7-17c8-4b04-a14c-7d0a3323c8aa" />
+
+Although the Metadata API has a `ActivitiesSettings.allowUsersToRelateMultipleContactsToTasksAndEvents` field, it is not possible to enable this setting using an API.
+
+> Beginning with API v36.0, this field is read-only in all versions of the API.
+>
+> Source: https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_activitiessettings.htm
