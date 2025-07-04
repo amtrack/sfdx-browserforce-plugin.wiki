@@ -49,10 +49,10 @@ For Scratch Orgs, please use a `config/project-scratch-def.json` like this:
 For Sandbox and Production orgs, enable the setting using an explicit deployment:
 
 ```shell
-sf project deploy start --source-dir sfdx-source/settings/Communities.settings-meta.xml
+sf project deploy start --source-dir unpackaged
 ```
 
-`sfdx-source/settings/Communities.settings-meta.xml`:
+`unpackaged/settings/Communities.settings-meta.xml`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -66,7 +66,7 @@ sf project deploy start --source-dir sfdx-source/settings/Communities.settings-m
 - 🔗 Salesforce Setup Menu: Security > Login Access Policies (`/partnerbt/loginAccessPolicies.apexp`)
 - 👉 Checkbox "Administrators Can Log in as Any User"
 - 🚀 implemented in [sfdx-browserforce-plugin@0.3.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v0.3.0) February 2018
-- ✅ supported in Metadata [SecuritySettings](hhttps://developer.salesforce.com/docs/atlas.en-us.222.0.api_meta.meta/api_meta/meta_securitysettings.htm) `enableAdminLoginAsAnyUser` since Salesforce API v47.0 (Winter '20)
+- ✅ supported in Metadata [SecuritySettings](https://developer.salesforce.com/docs/atlas.en-us.222.0.api_meta.meta/api_meta/meta_securitysettings.htm) `enableAdminLoginAsAnyUser` since Salesforce API v47.0 (Winter '20)
 - ❌ removed in [sfdx-browserforce-plugin@5.0.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v5.0.0) July 2025
 
 <img width="561" alt="Screenshot Administrators Can Log in as Any User" src="https://github.com/user-attachments/assets/de267548-3075-4b88-9a45-8662c442fd1e" />
@@ -105,14 +105,81 @@ For Scratch Orgs, please use a `config/project-scratch-def.json` like this:
 For Sandbox and Production orgs, enable the setting using an explicit deployment:
 
 ```shell
-sf project deploy start --source-dir sfdx-source/settings/Security.settings-meta.xml
+sf project deploy start --source-dir unpackaged
 ```
 
-`sfdx-source/settings/Security.settings-meta.xml`:
+`unpackaged/settings/Security.settings-meta.xml`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <SecuritySettings xmlns="http://soap.sforce.com/2006/04/metadata">
     <enableAdminLoginAsAnyUser>true</enableAdminLoginAsAnyUser>
 </SecuritySettings>
+```
+
+## Security IdentityProvider
+
+- 🔗 Salesforce Setup Menu: Identity > Identity Provider (`/lightning/setup/IdpPage/home`)
+- 👉 Enable/Disable Identity Provider
+- 🚀 implemented in [sfdx-browserforce-plugin@1.0.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v1.0.0) November 2018
+- ✅ supported in Metadata [IdentityProviderSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_identityprovidersettings.htm) `enableIdentityProvider` since Salesforce API v57.0 (Spring '23)
+- ❌ removed in [sfdx-browserforce-plugin@5.0.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/v5.0.0) July 2025
+
+<img width="557" alt="Screenshot Identity Provider" src="https://github.com/user-attachments/assets/d41ad075-0cbb-409a-bef5-dbf3a7270ef2" />
+
+Deprecated `browserforce-config.json`:
+
+```json
+{
+  "$schema": "https://github.com/amtrack/sfdx-browserforce-plugin/blob/v4.8.2/src/plugins/schema.json",
+  "settings": {
+    "security": {
+      "identityProvider": {
+        "enabled": true,
+        "certificate": "SelfSignedCert"
+      }
+    }
+  }
+}
+```
+
+Deploy a Certificate and the IdentityProviderSettings:
+
+```console
+$ tree unpackaged
+unpackaged
+├── certs
+│   ├── SelfSignedCert.crt
+│   └── SelfSignedCert.crt-meta.xml
+└── settings
+    └── IdentityProvider.settings-meta.xml
+
+3 directories, 3 files
+```
+
+```shell
+sf project deploy start --source-dir unpackaged
+```
+
+`unpackaged/settings/IdentityProvider.settings-meta.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<IdentityProviderSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <certificateName>SelfSignedCert</certificateName>
+    <enableIdentityProvider>true</enableIdentityProvider>
+</IdentityProviderSettings>
+```
+
+`unpackaged/certs/SelfSignedCert.crt-meta.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<Certificate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caSigned>false</caSigned>
+    <encryptedWithPlatformEncryption>false</encryptedWithPlatformEncryption>
+    <keySize>2048</keySize>
+    <masterLabel>SelfSignedCert</masterLabel>
+    <privateKeyExportable>true</privateKeyExportable>
+</Certificate>
 ```
