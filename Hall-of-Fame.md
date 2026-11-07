@@ -7,6 +7,50 @@
 
 Here's a list of settings which have been removed from sfdx-browserforce-plugin in favor of using the Metadata API instead:
 
+## SalesforceToSalesforce
+
+> [!WARNING]
+>
+> Unlike the other entries, this setting was not replaced by the Metadata API.
+> Salesforce is retiring Salesforce to Salesforce entirely (full retirement in Spring '27).
+
+- 🔗 Salesforce Setup Menu: Salesforce to Salesforce Settings
+  (`/_ui/s2s/ui/PartnerNetworkEnable/e`)
+- 👉 Checkbox "Enable"
+- 🚀 implemented in
+  [sfdx-browserforce-plugin@0.2.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/
+  v0.2.0) January 2018
+- ⚰️ retired by Salesforce: [Salesforce-to-Salesforce
+  Retirement](https://help.salesforce.com/s/articleView?id=005103355&type=1) (can no longer be
+  enabled in new orgs, full retirement in Spring '27)
+- ❌ removed in
+  [sfdx-browserforce-plugin@7.0.0](https://github.com/amtrack/sfdx-browserforce-plugin/releases/tag/
+  v7.0.0) November 2026
+
+Deprecated `browserforce-config.json`:
+
+```json
+{
+  "$schema": "https://github.com/amtrack/sfdx-browserforce-plugin/blob/v6.5.0/src/plugins/schema.json",
+  "settings": {
+    "salesforceToSalesforce": {
+      "enabled": true
+    }
+  }
+}
+```
+
+There is no direct replacement. Salesforce recommends these alternatives, depending on the use
+case:
+
+- **Partner Cloud**: sharing and collaboration with sales partners
+- **Data Cloud One**: unifying data across your company's Salesforce orgs
+- **MuleSoft Anypoint**: complex integrations across Salesforce and other systems
+- **MuleSoft for Flow**: low-code integrations built in Flow Builder (requires an add-on)
+
+Remove the `salesforceToSalesforce` entry from your `browserforce-config.json`.
+
+
 ## Communities
 
 - 🔗 Salesforce Setup Menu: Feature Settings > Digital Experiences > Settings `/lightning/setup/NetworkSettings/home`
